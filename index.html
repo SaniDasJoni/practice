@@ -1,108 +1,78 @@
-<!DOCTYPE html>
-<html lang="bn">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sani Das Joni</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            margin: 0;
-            padding: 20px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            color: #333;
-        }
-        .card {
-            background: #ffffff;
-            padding: 35px 25px;
-            border-radius: 20px;
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
-            max-width: 400px;
-            width: 100%;
-            text-align: center;
-        }
-        .avatar {
-            width: 90px;
-            height: 90px;
-            background: #667eea;
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 36px;
-            font-weight: bold;
-            margin: 0 auto 15px;
-        }
-        h1 {
-            margin: 0 0 8px;
-            font-size: 24px;
-            color: #222;
-        }
-        .subtitle {
-            color: #667eea;
-            font-weight: 600;
-            font-size: 14px;
-            margin-bottom: 15px;
-        }
-        p {
-            font-size: 15px;
-            line-height: 1.6;
-            color: #555;
-            margin-bottom: 25px;
-        }
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px;
-            margin-bottom: 25px;
-        }
-        .skill-tag {
-            background: #f0f2f5;
-            color: #444;
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 13px;
-            font-weight: 500;
-        }
-        .btn {
-            display: inline-block;
-            background: #667eea;
-            color: #ffffff;
-            text-decoration: none;
-            padding: 12px 28px;
-            border-radius: 25px;
-            font-weight: bold;
-            font-size: 15px;
-            transition: background 0.3s;
-        }
-        .btn:hover {
-            background: #5a6fd6;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio | Computer Science and Technology student</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef3f6;--card:#fff;--ink:#10263a;--mute:#4c6275;--line:#c5d3de;--blue:#1257c9;--on:#fff;--ok:#0b7a55;--no:#b3263e}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1b29;--card:#132739;--ink:#e6eff6;--mute:#9db2c4;--line:#29435a;--blue:#7db2ff;--on:#08182a;--ok:#5fd3a6;--no:#ff8a9c}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.65 'Bricolage Grotesque',system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+a{color:var(--blue)}
+nav{display:flex;gap:20px;justify-content:flex-end;flex-wrap:wrap;padding-top:20px}
+nav a{text-decoration:none}
+header{padding:72px 0 56px}
+h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1.02;letter-spacing:-.03em;margin-bottom:20px}
+h2{font-size:1.9rem;margin-bottom:18px}
+h3{margin-bottom:6px}
+p{max-width:65ch;color:var(--mute)}
+.btn{display:inline-block;margin-top:28px;padding:12px 22px;border-radius:6px;background:var(--blue);color:var(--on);text-decoration:none;font-weight:700}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+ul{padding-left:20px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+footer{padding:28px 0;color:var(--mute);border-top:1px solid var(--line)}
+a{overflow-wrap:anywhere}
+nav a{padding:10px 4px}
+.btn{text-align:center}
+@media(max-width:600px){
+body{font-size:1rem}
+nav{justify-content:space-between;gap:8px;position:sticky;top:0;background:var(--bg);padding:6px 0;border-bottom:1px solid var(--line)}
+header{padding:40px 0 36px;text-align:center}
+.btn{display:block;padding:14px}
+section{padding:32px 0;scroll-margin-top:56px}
+h2{font-size:1.5rem}
+.cols{grid-template-columns:1fr;gap:12px}
+.cols>div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+footer{text-align:center}
+}
+</style>
 </head>
 <body>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#skills">Studies</a><a href="#contact">Contact</a></nav>
 
-    <div class="card">
-        <div class="avatar">Sani</div>
-        <h1>সানি দাশ জনি</h1>
-        <div class="subtitle">শিক্ষার্থী ও প্রযুক্তি প্রেমী</div>
-        <p>স্বাগতম! এটি আমার তৈরি প্রথম লাইভ ওয়েবসাইট। আমি নতুন প্রযুক্তি ও প্রোগ্রামিং শিখতে ভালোবাসি।</p>
-        
-        <div class="skills">
-            <span class="skill-tag">ওয়েব ডিজাইন</span>
-            <span class="skill-tag">আফিস ওয়ার্ক</span>
-            <span class="skill-tag">প্রযুক্তি</span>
-        </div>
+<header>
+  <!-- EDIT: replace "Your Name" -->
+  <h1>Your Name</h1>
+  <p>Computer Science and Technology student at Moulvibazar Polytechnic Institute, Bangladesh. I am in my first semester and learning to build for the web.</p>
+  <a class="btn" href="#contact">Contact me</a>
+</header>
 
-        <a href="sani.das.joni@gmail.com" class="btn">যোগাযোগ করুন</a>
-    </div>
+<section id="about">
+  <h2>About me</h2>
+  <p>I recently started my diploma in Computer Science and Technology. I want to learn how to build websites and turn what I study into working projects.</p>
+</section>
 
+<section id="skills">
+  <h2>What I am studying</h2>
+  <div class="cols">
+    <div><h3>First semester</h3><p>Mathematics, physics, basic electricity, English and Bangla.</p></div>
+    <div><h3>Learning next</h3><p>Website building and web development.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <!-- EDIT: replace the email and GitHub links -->
+  <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+  <p>GitHub: <a href="https://github.com/your-username">github.com/your-username</a></p>
+</section>
+<footer>Built with HTML and CSS.</footer>
+</div>
 </body>
 </html>
-
